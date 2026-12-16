@@ -1,0 +1,7 @@
+﻿ID,Name / Location,Start,End,Lon,Lat,Altitude / m,Surface Type
+SGP_C1,"Southern Great Plains, OK, Central Facility",1993-07-01,N/A,-97.487643,36.607322,314,Rangeland (Sandy)
+SGP_E13,"Southern Great Plains, OK, Extended and Colocated with C1",1993-07-20,N/A,-97.485561,36.604937,318,Pasture and Wheat
+SGP_E14,"Southern Great Plains, OK, Secondary Extended",2001-03-21,N/A,-97.487684,36.605216,314,Pasture and Wheat
+BNF_M1,"Bankhead National Forest, AL, Main Site",2024-10-01,N/A,-87.338177,34.342481,293,Awaiting information
+BNF_S20,"Bankhead National Forest, AL, Supplemental facility at Courtland",2024-10-01,N/A,-87.292676,34.653784,178,Awaiting information
+BNF_S40,"Bankhead National Forest, AL, Supplemental facility at Double Springs",2024-10-01,N/A,-87.453905,34.178796,236,Awaiting information
